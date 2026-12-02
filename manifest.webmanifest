@@ -1,6 +1,6 @@
 {
-  "name": "영주 AI 오피스",
-  "short_name": "AI 오피스",
+  "name": "개인 오피스",
+  "short_name": "개인 오피스",
   "id": "/yj-office/",
   "start_url": "./",
   "scope": "./",
